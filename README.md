@@ -2,7 +2,10 @@
 Class 20 12/12 Lecture
 
 **Author:** Casey Kearney
+
 **Last updated:** 12/12/2025
+
+Add a new change.
 
 This is my new demo repository for today.
 
