@@ -1,6 +1,9 @@
 # PP422-AT-Class20-Demo
 Class 20 12/12 Lecture
 
+**Author:** Casey Kearney
+**Last updated:** 12/12/2025
+
 This is my new demo repository for today.
 
 ## This is a subheading
