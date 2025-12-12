@@ -17,3 +17,10 @@ I want a bulleted list
 
 * item 1
 * item 2
+
+## LASSO Plot
+
+A plot I made for the LASSO is:
+
+![Figure of a LASSO Plot for MSE against lambda values](figures/roc_lasso.png)
+
